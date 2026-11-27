@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Dt as e,M as t,_ as n}from"./src-BVjLLwVO.js";import{Pt as r,S as i,U as a,b as o,dt as s,f as c,h as l,it as u,y as d}from"./runtime-core.esm-bundler-n_q3MlBT.js";import{t as f}from"./fixed-bar-CpF2QC-z.js";import{t as p}from"./page-header-CR3mtnOl.js";import{o as m}from"./index-B_a5QUzm.js";import{t as h}from"./DetailForm-gZtODdlQ.js";import{_ as g,g as _}from"./useApi-SF8tY_yo-Dt3qEDcZ.js";var v={class:`max-w-4xl w-full`},y=i({name:`PagesExampleFormModeDetail`,__name:`detail`,setup(i){let y=_(),b=g(),x=u(`formRef`);function S(){x.value?.submit().then(e=>{e&&(m.emit(`get-data-list`),C())})}function C(){b.back({name:`standardModuleExampleList`})}return(i,u)=>{let m=e,g=t,_=p,b=f,w=n;return a(),l(`div`,null,[o(b,{position:`top`,class:`p-0`},{default:s(()=>[o(_,{title:r(y).params.id?`编辑标准模块`:`新增标准模块`,class:`mb-0 border-b-none`},{default:s(()=>[o(g,{variant:`outline`,size:`sm`,class:`rounded-full`,onClick:C},{default:s(()=>[o(m,{name:`i-ep:arrow-left`}),u[0]||(u[0]=d(` 返回 `,-1))]),_:1})]),_:1},8,[`title`])]),_:1}),o(w,null,{default:s(()=>[c(`div`,v,[o(h,{id:r(y).params.id,ref_key:`formRef`,ref:x},null,8,[`id`])])]),_:1}),o(b,{position:`bottom`,class:`flex-center gap-4`},{default:s(()=>[o(g,{onClick:S},{default:s(()=>[...u[1]||(u[1]=[d(` 提交 `,-1)])]),_:1}),o(g,{variant:`outline`,onClick:C},{default:s(()=>[...u[2]||(u[2]=[d(` 取消 `,-1)])]),_:1})]),_:1})])}}});export{y as default};

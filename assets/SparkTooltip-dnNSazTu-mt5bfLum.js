@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{_t as e,wt as t}from"./lib-BaWaqwnJ-DvBLXr5U.js";import{t as n}from"./_plugin-vue_export-helper-BDNMzG2s-BDNMzG2s.js";import{At as r,B as i,P as a,Tt as o,U as s,ct as c,d as l,h as u,q as d,sn as f}from"./runtime-core.esm-bundler-n_q3MlBT.js";var p=n({__name:`SparkTooltip`,props:{svgRef:{type:Object},x:{type:Number,required:!0},y:{type:Number,required:!0},prevX:{type:Number,required:!0},prevY:{type:Number,required:!0},offsetY:{type:Number,default:0},background:{type:String},backgroundOpacity:{type:Number,default:100},borderRadius:{type:Number,default:2},borderWidth:{type:Number,default:0},borderColor:{type:String,default:`#FFFFFF`},color:{type:String},fontSize:{type:Number}},setup(n){let p=n,m=r(p.svgRef),h=o(null),g=o(0),_=o(0),v=o(!1),y=l(()=>t(p.background,p.backgroundOpacity)),b=async()=>{if(!m.value||!h.value)return;let t=e({svgElement:m.value,element:h.value,x:p.x,y:p.y,offsetY:p.offsetY}),n=e({svgElement:m.value,element:h.value,x:p.prevX,y:p.prevY,offsetY:p.offsetY});t&&n&&(v.value=!1,g.value=n.top,_.value=n.left,await a(),setTimeout(()=>{v.value=!0,g.value=t.top,_.value=t.left},50))};return i(b),c(()=>[p.x,p.y,p.prevX,p.prevY],()=>b(),{immediate:!0}),(e,t)=>(s(),u(`div`,{ref_key:`tooltipRef`,ref:h,class:`vue-data-ui-spark-tooltip`,style:f({position:`fixed`,top:`${g.value}px`,left:`${_.value}px`,pointerEvents:`none`,background:y.value,color:p.color,fontSize:`${p.fontSize}px`,borderRadius:`${p.borderRadius}px`,border:`${p.borderWidth}px solid ${p.borderColor}`,transition:v.value?`top 0.3s ease-out, left 0.3s ease-out`:`none`})},[d(e.$slots,`default`,{},void 0,!0)],4))}},[[`__scopeId`,`data-v-57d870b0`]]);export{p as default};

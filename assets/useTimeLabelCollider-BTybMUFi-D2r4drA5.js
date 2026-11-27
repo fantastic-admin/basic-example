@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{P as e,ct as t}from"./runtime-core.esm-bundler-n_q3MlBT.js";function n({timeLabelsEls:n,timeLabels:r,slicer:i,configRef:a,rotationPath:o,autoRotatePath:s,isAutoSize:c,setViewBox:l,forceResizeObserver:u,callback:d,targetClass:f=`.vue-data-ui-time-label`,rotation:p=-30.0001,height:m=null,width:h=null,resizeDebounceMs:g=200}){function _(e,t){return t.reduce((e,t)=>e&&e[t],e)}function v(e,t,n){t.slice(0,-1).reduce((e,t)=>e[t],e)[t.slice(-1)]=n}function y(e){let t=/translate\(\s*([^\s,]+)\s*,\s*([^\s,]+)\s*\)/.exec(e);return t?{x:parseFloat(t[1]),y:parseFloat(t[2])}:{x:0,y:0}}function b(){let e=n.value;if(!e)return!1;let t=Array.from(e.querySelectorAll(f)).map(e=>({...y(e.getAttribute(`transform`)),width:e.getBBox().width})),r=!1;for(let e=0;e<t.length&&!r;e+=1)for(let n=e+1;n<t.length;n+=1){let i=t[e],a=t[n];if(!(i.x+i.width+4<a.x||a.x+a.width+4<i.x)){r=!0;break}}let i=_(a.value,o);return r&&!i?(v(a.value,o,p),d&&d({collision:r}),c.value&&l&&u&&(l(),u()),!0):!r&&i===p&&(v(a.value,o,0),d&&d({collision:r}),!0)}async function x(){return await e(),b()}function S(e,t){let n;return(...r)=>{clearTimeout(n),n=setTimeout(()=>e(...r),t)}}let C=S(x,g);return m&&h&&t([()=>h.value,()=>m.value],async([e,t],[n,r])=>{_(a.value,s)&&((e!==n||t!==r)&&g>0?C():await x())}),t([()=>r.value,()=>_(a.value,o),()=>i.value.start,()=>i.value.end],async([,,e,t],[,,n,r])=>{_(a.value,s)&&(e!==n||t!==r?C():await x())},{immediate:!0}),{detectTimeLabelCollision:x,detectTimeLabelCollisionNow:b}}export{n as t};

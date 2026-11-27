@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{ct as e,d as t}from"./runtime-core.esm-bundler-n_q3MlBT.js";function n({tableUnit:n,userOptions:a,waitForTableMount:o=!1,...s}){let{config:c,mutableConfig:l,showTable:u}=s,d=t(()=>r(s)),f=()=>l.value.showTable;e(o?[f,n]:[f],([e])=>i(e,c,n,u),{flush:o?`post`:`pre`});function p(){l.value.showTable=!f()}function m(){l.value.showTable=!1,a.value?.setTableIconState(!1)}return{tableComponent:d,toggleTable:p,closeTable:m}}function r({config:e,style:t,titleStyle:n=t,mutableConfig:r,dialog:i,accordion:a,isFullscreen:o,parent:s,maxWidth:c,isCursorPointer:l,showTable:u}){let d=e.value.table.useDialog&&!(u?u():e.value.table.show),f=r.value.showTable;return{component:d?i:a,title:`${n.value.title.text}${n.value.title.subtitle.text?`: ${n.value.title.subtitle.text}`:``}`,props:d?{backgroundColor:e.value.table.th.backgroundColor,color:e.value.table.th.color,headerColor:e.value.table.th.color,headerBg:e.value.table.th.backgroundColor,isFullscreen:o.value,fullscreenParent:s.value,forcedWidth:Math.min(c,window.innerWidth*.8),...l?{isCursorPointer:l.value}:{}}:{hideDetails:!0,config:{open:f,maxHeight:1e4,body:{backgroundColor:t.value.backgroundColor,color:t.value.color},head:{backgroundColor:t.value.backgroundColor,color:t.value.color}}}}}function i(e,t,n,r){if(r?r():t.value.table.show)return;let i=n.value;e&&t.value.table.useDialog?i?.open?.():i?.close?.()}export{n,r,i as t};

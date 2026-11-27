@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Dt as e,M as t,_ as n}from"./src-BVjLLwVO.js";import{J as r,Pt as i,S as a,Tt as o,U as s,b as c,ct as l,dt as u,h as d}from"./runtime-core.esm-bundler-n_q3MlBT.js";import{v as f}from"./index-B_a5QUzm.js";import{t as p}from"./page-header-CR3mtnOl.js";import{t as m}from"./alert-DH-r23u3.js";import{t as h}from"./command-BDbLlIFA.js";import{t as g}from"./settings-DWXQ64R7.js";var _=a({__name:`vxe-table`,setup(a){let _=g();l(()=>_.currentColorScheme,()=>{f.setTheme(_.currentColorScheme)},{immediate:!0});let v=o([{id:10001,name:`Test1`,role:`Develop`,sex:`Man`,age:28,address:`test abc`},{id:10002,name:`Test2`,role:`Test`,sex:`Women`,age:22,address:`Guangzhou`},{id:10003,name:`Test3`,role:`PM`,sex:`Man`,age:32,address:`Shanghai`},{id:10004,name:`Test4`,role:`Designer`,sex:`Women`,age:24,address:`Shanghai`}]);function y(e){window.open(e,`_blank`)}return(a,o)=>{let l=e,f=t,g=p,_=r(`vxe-column`),b=r(`vxe-table`,!0),x=n;return s(),d(`div`,null,[c(m),c(g,{title:`Vxe Table`},{description:u(()=>[c(h,{text:`pnpm add xe-utils vxe-table`})]),default:u(()=>[c(f,{variant:`outline`,size:`icon`,onClick:o[0]||(o[0]=e=>y(`https://github.com/x-extends/vxe-table`))},{default:u(()=>[c(l,{name:`i-simple-icons:github`})]),_:1})]),_:1}),c(x,null,{default:u(()=>[c(b,{data:i(v)},{default:u(()=>[c(_,{field:`name`,title:`Name`}),c(_,{field:`sex`,title:`Sex`}),c(_,{field:`age`,title:`Age`})]),_:1},8,[`data`])]),_:1})])}}});export{_ as default};

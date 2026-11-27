@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{r as e}from"./rolldown-runtime-BWaJ3C7D.js";import{b as t}from"./src-BVjLLwVO.js";import{B as n,Pt as r,S as i,Tt as a,U as o,Y as s,b as c,dt as l,ft as u,h as d,it as f}from"./runtime-core.esm-bundler-n_q3MlBT.js";import{n as p,t as m}from"./form-DLikQ8qe.js";import{t as h}from"./useToast-Cb49tfIa.js";import{g}from"./index-B_a5QUzm.js";var _={list:e=>g.get(`standard_module/list`,{params:e,fake:!0}),detail:e=>g.get(`standard_module/detail`,{params:{id:e},fake:!0}),create:e=>g.post(`standard_module/create`,e,{fake:!0}),edit:e=>g.post(`standard_module/edit`,e,{fake:!0}),delete:e=>g.post(`standard_module/delete`,{id:e},{fake:!0})},v=i({__name:`index`,props:{id:{default:``}},setup(e,{expose:i}){let g=e,v=a(!1),y=f(`formRef`),b=a({id:g.id,title:``}),x={title(e){return e?!0:`请输入标题`}};n(()=>{b.value.id!==``&&S()});function S(){v.value=!0,_.detail(b.value.id).then(e=>{v.value=!1,b.value.title=e.data.title}).catch(()=>{v.value=!1})}async function C(){return(await y.value?.validate())?.valid?(b.value.id===``?(await _.create(b.value),h().success(`新增成功`)):(await _.edit(b.value),h().success(`编辑成功`)),!0):!1}return i({submit:C}),(e,n)=>{let i=t,a=p,f=m,h=s(`loading`);return u((o(),d(`div`,null,[c(f,{ref_key:`formRef`,ref:y,model:r(b),"validation-schema":x,"label-placement":`right`,"label-width":120},{default:l(()=>[c(a,{name:`title`,label:`标题`,required:``},{default:l(()=>[c(i,{placeholder:`请输入标题`,class:`w-full`})]),_:1})]),_:1},8,[`model`])])),[[h,r(v)]])}}}),y=e({default:()=>b}),b=v;export{y as n,_ as r,b as t};

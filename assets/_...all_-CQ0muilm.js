@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{M as e}from"./src-BVjLLwVO.js";import{B as t,S as n,U as r,b as i,dt as a,f as o,h as s,y as c}from"./runtime-core.esm-bundler-n_q3MlBT.js";import{_ as l,g as u}from"./useApi-SF8tY_yo-Dt3qEDcZ.js";import{t as d}from"./settings-DWXQ64R7.js";import{f}from"./index-B_a5QUzm.js";var p={class:`flex flex-col h-full`},m={class:`border-block border-dashed flex flex-1`},h={class:`border-inline border-dashed flex-center flex-1 relative`},g={class:`p-4 flex-col-center gap-4 lg:p-12`},_=n({__name:`[...all]`,setup(n){let _=u(),v=l(),y=d(),b=f();t(()=>{y.settings.topbar.tabbar&&b.remove(_.meta.activeMenu||_.fullPath)});function x(){v.push(y.settings.app.home.fullPath)}return(t,n)=>{let l=e;return r(),s(`div`,p,[n[5]||(n[5]=o(`div`,{class:`flex h-[5vh] lg:h-[10vh]`},[o(`div`,{class:`w-[5vh] lg:w-[10vh]`}),o(`div`,{class:`border-inline border-dashed flex-1`}),o(`div`,{class:`w-[5vh] lg:w-[10vh]`})],-1)),o(`div`,m,[n[3]||(n[3]=o(`div`,{class:`w-[5vh] lg:w-[10vh]`},null,-1)),o(`div`,h,[o(`div`,g,[n[1]||(n[1]=o(`h1`,{class:`text-6xl font-bold m-0 lg:text-9xl`},` 404 `,-1)),n[2]||(n[2]=o(`div`,{class:`text-xl text-secondary-foreground/50 mx-0 text-center`},` 哎呀，页面不存在 `,-1)),i(l,{variant:`link`,class:`text-unset`,onClick:x},{default:a(()=>[...n[0]||(n[0]=[c(` 返回首页 `,-1)])]),_:1})])]),n[4]||(n[4]=o(`div`,{class:`w-[5vh] lg:w-[10vh]`},null,-1))]),n[6]||(n[6]=o(`div`,{class:`flex h-[5vh] lg:h-[10vh]`},[o(`div`,{class:`w-[5vh] lg:w-[10vh]`}),o(`div`,{class:`border-inline border-dashed flex-1`}),o(`div`,{class:`w-[5vh] lg:w-[10vh]`})],-1))])}}});export{_ as default};
